@@ -1,0 +1,19 @@
+display_name: "政务云资源服务招投标商机雷达"
+display_name_en: "Government Cloud Resource Service Tender Opportunity Radar"
+short_description: "发现政务云资源服务招投标线索，核验资源规格与云服务形态"
+description: "查询各级政务服务和数据管理部门、大数据局、政务云管理中心、政务云运营单位及使用政务云的事业单位的政务云资源服务采购、中标及采购意向公告，覆盖云主机与计算资源、云存储与备份容灾、云网络与负载均衡、数据库与中间件、容器与云原生、云桌面、云资源租赁与扩容、云服务目录与云管平台、迁移上云、云运维与云安全服务、信创云适配；资源规格与数量、服务期限、SLA 与可用率、计量计费与结算方式、等保责任边界与上云范围以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分云资源租赁与扩容服务、云平台与云管建设、云运维迁移与安全服务三类；服务器存储等硬件纯供货、机房与数据中心土建机电、应用系统开发、网络专线与带宽租赁、纯等保测评、企业私有云及通用 IDC 不自动纳入。不评价安全性与合规结论，不索取系统架构与账号密钥。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $government-cloud-resource-service-tender-opportunity-radar 查找政务云资源服务招投标商机，并依据公告核验云资源规格与数量、服务期限、SLA 与可用率、计量计费与结算方式、等保责任边界及上云迁移范围。"
+examples_zh:
+  - "查全国近30天政务云资源服务采购公告，先看第1页。"
+  - "核验这份招标是否明确写出云资源规格与数量、服务期限、SLA 与可用率、计量计费与结算方式、等保责任边界与上云迁移范围。"
+  - "分析近6个月政务云资源服务招投标公告的地区分布，区分云资源租赁与扩容服务、云平台与云管建设、云运维迁移与安全服务，说明样本范围与限制。"
+examples_en:
+  - "Find government cloud resource service procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states resource specs and quantities, service terms, SLAs and availability, metering and settlement, compliance duties and migration scope."
+  - "Analyze the regional distribution of government cloud resource service tenders over the last six months, separating leasing and expansion, platform builds, and operations or migration services, and state the sample limits."
+interface:
+  display_name: "政务云资源服务招投标商机雷达"
+  short_description: "发现政务云资源服务招投标线索，核验资源规格与云服务形态"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $government-cloud-resource-service-tender-opportunity-radar 查找并核验政务云资源服务招投标商机。"
